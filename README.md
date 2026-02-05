@@ -1,4 +1,4 @@
-## Brief History
+## A Brief History
 
 ## Prerequisites
 ### Metric space
